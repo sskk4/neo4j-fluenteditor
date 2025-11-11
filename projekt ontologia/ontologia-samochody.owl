@@ -1,0 +1,632 @@
+﻿<?xml version = '1.0' encoding = 'UTF-8'?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#" xml:base="http://www.ontorion.com/ontologies/Ontology85a6f6ca971d4a6497fd1f95e4f00527#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" ontologyIRI="http://www.ontorion.com/ontologies/Ontology85a6f6ca971d4a6497fd1f95e4f00527#">
+  <Prefix name="" IRI="http://www.ontorion.com/ontologies/Ontology85a6f6ca971d4a6497fd1f95e4f00527#" />
+  <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#" />
+  <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#" />
+  <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#" />
+  <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#" />
+  <SubClassOf>
+    <Class IRI="EuropeanCountry" />
+    <Class IRI="Country" />
+  </SubClassOf>
+  <SubClassOf>
+    <Class IRI="AsianCountry" />
+    <Class IRI="Country" />
+  </SubClassOf>
+  <SubClassOf>
+    <Class IRI="NorthAmericanCountry" />
+    <Class IRI="Country" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Audi" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="%02BMW" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Citroen" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Dacia" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Fiat" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Ford" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Hyundai" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Kia" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Mercedes" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Nissan" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Opel" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Peugeot" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Renault" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Seat" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Skoda" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Toyota" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Volkswagen" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Volvo" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Tesla" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Chevrolet" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Honda" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Mazda" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Mitsubishi" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Subaru" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Brand" />
+    <NamedIndividual IRI="Suzuki" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="Germany" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="France" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="Romania" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="Italy" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="Sweden" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="Spain" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="EuropeanCountry" />
+    <NamedIndividual IRI="CzechRepublic" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="NorthAmericanCountry" />
+    <NamedIndividual IRI="%02USA" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="AsianCountry" />
+    <NamedIndividual IRI="SouthKorea" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="AsianCountry" />
+    <NamedIndividual IRI="Japan" />
+  </ClassAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Germany" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Audi" />
+    <NamedIndividual IRI="Germany" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Citroen" />
+    <NamedIndividual IRI="France" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Dacia" />
+    <NamedIndividual IRI="Romania" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Fiat" />
+    <NamedIndividual IRI="Italy" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Ford" />
+    <NamedIndividual IRI="%02USA" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Hyundai" />
+    <NamedIndividual IRI="SouthKorea" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Kia" />
+    <NamedIndividual IRI="SouthKorea" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="Germany" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Nissan" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Opel" />
+    <NamedIndividual IRI="Germany" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Peugeot" />
+    <NamedIndividual IRI="France" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Renault" />
+    <NamedIndividual IRI="France" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Seat" />
+    <NamedIndividual IRI="Spain" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Skoda" />
+    <NamedIndividual IRI="CzechRepublic" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Volkswagen" />
+    <NamedIndividual IRI="Germany" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Volvo" />
+    <NamedIndividual IRI="Sweden" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Honda" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Mazda" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Mitsubishi" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Subaru" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Suzuki" />
+    <NamedIndividual IRI="Japan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Tesla" />
+    <NamedIndividual IRI="%02USA" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="isFrom" />
+    <NamedIndividual IRI="Chevrolet" />
+    <NamedIndividual IRI="%02USA" />
+  </ObjectPropertyAssertion>
+  <SubClassOf>
+    <Class IRI="BodyType" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Sedan" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Hatchback" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="%02SUV" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Coupe" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Convertible" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Wagon" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Pickup" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Minivan" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Van" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Roadster" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="BodyType" />
+    <NamedIndividual IRI="Crossover" />
+  </ClassAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="Sedan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Hatchback" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="Subaru" />
+    <NamedIndividual IRI="Sedan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Sedan" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="%02SUV" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasBodyType" />
+    <NamedIndividual IRI="Ford" />
+    <NamedIndividual IRI="Pickup" />
+  </ObjectPropertyAssertion>
+  <SubClassOf>
+    <Class IRI="FuelType" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="FuelType" />
+    <NamedIndividual IRI="Diesel" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="FuelType" />
+    <NamedIndividual IRI="Hybrid" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="FuelType" />
+    <NamedIndividual IRI="Gasoline" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="FuelType" />
+    <NamedIndividual IRI="Electric" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="FuelType" />
+    <NamedIndividual IRI="%02LPG" />
+  </ClassAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Hybrid" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="Gasoline" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Diesel" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="Diesel" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="Electric" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasEngineType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="Electric" />
+  </ObjectPropertyAssertion>
+  <SubClassOf>
+    <Class IRI="DriveType" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="DriveType" />
+    <NamedIndividual IRI="%02FWD" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="DriveType" />
+    <NamedIndividual IRI="%02RWD" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="DriveType" />
+    <NamedIndividual IRI="%02AWD" />
+  </ClassAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="%02BMW" />
+    <NamedIndividual IRI="%02AWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Audi" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="%02RWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Mercedes" />
+    <NamedIndividual IRI="%02AWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Ford" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Hyundai" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Kia" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="%02AWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Honda" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Nissan" />
+    <NamedIndividual IRI="%02FWD" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasDriveType" />
+    <NamedIndividual IRI="Nissan" />
+    <NamedIndividual IRI="%02AWD" />
+  </ObjectPropertyAssertion>
+  <SubClassOf>
+    <Class IRI="Class" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Luxury" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Offroad" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Sport" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Cheap" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Popular" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Small" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="Class" />
+    <NamedIndividual IRI="Mini" />
+  </ClassAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasClass" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="Popular" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasClass" />
+    <NamedIndividual IRI="Ford" />
+    <NamedIndividual IRI="Popular" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasClass" />
+    <NamedIndividual IRI="Tesla" />
+    <NamedIndividual IRI="Popular" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasClass" />
+    <NamedIndividual IRI="Honda" />
+    <NamedIndividual IRI="Popular" />
+  </ObjectPropertyAssertion>
+  <ObjectPropertyAssertion>
+    <ObjectProperty IRI="hasClass" />
+    <NamedIndividual IRI="Toyota" />
+    <NamedIndividual IRI="Cheap" />
+  </ObjectPropertyAssertion>
+  <SubClassOf>
+    <Class IRI="SafetyFeature" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="%02ABS" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="Airbags" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="ElectronicStabilityControl" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="TractionControlSystem" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="LaneDepartureWarning" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="BlindSpotMonitoring" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="ForwardCollisionWarning" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="AutomaticEmergencyBraking" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="AdaptiveCruiseControl" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="ParkingSensors" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="ChildSafetyLocks" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="AntiTheftSystem" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="RainSensingWipers" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="SafetyFeature" />
+    <NamedIndividual IRI="LedHeadlights" />
+  </ClassAssertion>
+  <SubClassOf>
+    <Class IRI="PerfomanceMetric" />
+    <Class IRI="TechnicalData" />
+  </SubClassOf>
+  <ClassAssertion>
+    <Class IRI="PerfomanceMetric" />
+    <NamedIndividual IRI="Horsepower" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="PerfomanceMetric" />
+    <NamedIndividual IRI="Torque" />
+  </ClassAssertion>
+  <ClassAssertion>
+    <Class IRI="PerfomanceMetric" />
+    <NamedIndividual IRI="TopSpeed" />
+  </ClassAssertion>
+</Ontology>
+<!--Generated by Cognitum FluentEditor2015, a part of Ontorion(TM) Knowledge Management Framework, (with support of OwlApi)-->

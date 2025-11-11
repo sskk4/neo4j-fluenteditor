@@ -1,0 +1,176 @@
+﻿Title: 'Cars'.
+Author: 'Sebastian Kolański'.
+
+Comment: 'Country types'.
+Every european-country is a country.
+Every asian-country is a country.
+Every north-american-country is a country.
+
+Comment: 'Brands'.
+Audi is a brand.
+BMW is a brand.
+Citroen is a brand.
+Dacia is a brand.
+Fiat is a brand.
+Ford is a brand.
+Hyundai is a brand.
+Kia is a brand.
+Mercedes is a brand.
+Nissan is a brand.
+Opel is a brand.
+Peugeot is a brand.
+Renault is a brand.
+Seat is a brand.
+Skoda is a brand.
+Toyota is a brand.
+Volkswagen is a brand.
+Volvo is a brand.
+Tesla is a brand.
+Chevrolet is a brand.
+Honda is a brand.
+Mazda is a brand.
+Mitsubishi is a brand.
+Subaru is a brand.
+Suzuki is a brand.
+
+Comment: 'Countries'.
+Germany is a european-country.
+France is a european-country.
+Romania is a european-country.
+Italy is a european-country.
+Sweden is a european-country.
+Spain is a european-country.
+Czech-Republic is a european-country.
+
+USA is a north-american-country.
+
+South-Korea is an asian-country.
+Japan is an asian-country.
+
+Comment: 'Cars associated with countries.'.
+BMW is-from Germany.
+Audi is-from Germany.
+Citroen is-from France.
+Dacia is-from Romania.
+Fiat is-from Italy.
+Ford is-from USA.
+Hyundai is-from South-Korea.
+Kia is-from South-Korea.
+Mercedes is-from Germany.
+Nissan is-from Japan.
+Opel is-from Germany.
+Peugeot is-from France.
+Renault is-from France.
+Seat is-from Spain.
+Skoda is-from Czech-Republic.
+Toyota is-from Japan.
+Volkswagen is-from Germany.
+Volvo is-from Sweden.
+Honda is-from Japan.
+Mazda is-from Japan.
+Mitsubishi is-from Japan.
+Subaru is-from Japan.
+Suzuki is-from Japan.
+Tesla is-from USA.
+Chevrolet is-from USA.
+
+Comment: 'Body types'.
+Every body-type is a technical-data.
+Sedan is a body-type.
+Hatchback is a body-type.
+SUV is a body-type.
+Coupe is a body-type.
+Convertible is a body-type.
+Wagon is a body-type.
+Pickup is a body-type.
+Minivan is a body-type.
+Van is a body-type.
+Roadster is a body-type.
+Crossover is a body-type.
+
+Mercedes has-body-type Sedan.
+BMW has-body-type Hatchback.
+Subaru has-body-type Sedan.
+BMW has-body-type Sedan.
+Toyota has-body-type SUV.
+Ford has-body-type Pickup.
+
+Comment: 'Fuel types'.
+Every fuel-type is a technical-data.
+Diesel is a fuel-type.
+Hybrid is a fuel-type.
+Gasoline is a fuel-type.
+Electric is a fuel-type.
+LPG is a fuel-type.
+
+BMW has-engine-type Hybrid.
+Mercedes has-engine-type Gasoline.
+BMW has-engine-type Diesel.
+Mercedes has-engine-type Diesel.
+BMW has-engine-type Electric.
+Mercedes has-engine-type Electric.
+
+Comment:'Drive types'.
+Every drive-type is a technical-data.
+FWD is a drive-type.
+RWD is a drive-type.
+AWD is a drive-type.
+
+BMW has-drive-type FWD.
+BMW has-drive-type AWD.
+Audi has-drive-type FWD.
+Audi has-drive-type FWD.
+Mercedes has-drive-type RWD.
+Mercedes has-drive-type AWD.
+Ford has-drive-type FWD.
+Hyundai has-drive-type FWD.
+Kia has-drive-type FWD.
+Toyota has-drive-type FWD.
+Toyota has-drive-type AWD.
+Honda has-drive-type FWD.
+Nissan has-drive-type FWD.
+Nissan has-drive-type AWD.
+
+Comment:'Car classes'.
+Every class is a technical-data.
+Luxury is a class.
+Offroad is a class.
+Sport is a class.
+Cheap is a class.
+Popular is a class.
+Small is a class.
+Mini is a class.
+
+Toyota has-class Popular.
+Ford has-class Popular.
+Tesla has-class Popular.
+Honda has-class Popular.
+
+Toyota has-class Cheap.
+
+Comment:'Safety Features'.
+Every safety-feature is a technical-data.
+ABS is a safety-feature.  
+Airbags is a safety-feature. 
+Electronic-Stability-Control is a safety-feature.
+Traction-Control-System is a safety-feature.
+Lane-Departure-Warning is a safety-feature.
+Blind-Spot-Monitoring is a safety-feature.
+Forward-Collision-Warning is a safety-feature.
+Automatic-Emergency-Braking is a safety-feature.
+Adaptive-Cruise-Control is a safety-feature.
+Parking-Sensors is a safety-feature.
+Child-Safety-Locks is a safety-feature.
+Anti-Theft-System is a safety-feature.
+Rain-Sensing-Wipers is a safety-feature.
+Led-Headlights is a safety-feature.
+
+Comment:'Performance Metrics'.
+Every perfomance-metric is a technical-data.
+Horsepower is a perfomance-metric.
+Torque is a perfomance-metric.
+Top-Speed is a perfomance-metric.
+
+
+
+
